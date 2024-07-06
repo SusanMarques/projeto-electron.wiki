@@ -66,7 +66,7 @@ O objetivo deste projeto é criar uma aplicação em Electron que recebe quatro 
 
 ## Estrutura do Projeto
 
-```plaintext
+
 calculadora-de-media/
 ├── assets/
 │   ├── images/
