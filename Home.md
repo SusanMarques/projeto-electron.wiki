@@ -78,6 +78,7 @@ calculadora-de-media/
 ├── main.js
 ├── package.json
 └── README.md
+
 ## Contribuições
 
 Contribuições são bem-vindas! Se você deseja contribuir com este projeto, siga os passos abaixo:
@@ -103,7 +104,7 @@ Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](L
 
 ## Autores e Agradecimentos
 
-- **Susan Marques:** Desenvolvedor principal do projeto.
+- **Seu Nome:** Desenvolvedor principal do projeto.
 
 Agradecimentos especiais a todos os contribuidores e à comunidade que ajudaram com feedbacks e sugestões.
 
