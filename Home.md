@@ -100,11 +100,11 @@ Contribuições são bem-vindas! Se você deseja contribuir com este projeto, si
 
 ## Licença
 
-Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](LICENSE) para obter mais informações.
+Este projeto está licenciado sob a Licença MIT. Consulte o arquivo [LICENSE](https://github.com/SusanMarques/projeto-electron/blob/master/LICENSE) para obter mais informações.
 
 ## Autores e Agradecimentos
 
-- **Seu Nome:** Desenvolvedor principal do projeto.
+- **Susan Marques:** Desenvolvedor principal do projeto.
 
 Agradecimentos especiais a todos os contribuidores e à comunidade que ajudaram com feedbacks e sugestões.
 
