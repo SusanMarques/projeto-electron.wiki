@@ -65,8 +65,7 @@ O objetivo deste projeto é criar uma aplicação em Electron que recebe quatro 
 4. O resultado da média será exibido em destaque na interface.
 
 ## Estrutura do Projeto
-
-
+```plaintext
 calculadora-de-media/
 ├── assets/
 │   ├── images/
@@ -78,6 +77,7 @@ calculadora-de-media/
 ├── main.js
 ├── package.json
 └── README.md
+```
 
 ## Contribuições
 
